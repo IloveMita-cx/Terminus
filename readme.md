@@ -23,6 +23,7 @@ Terminus has been tested on these device/build pairs:
 | iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |
 | iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
 | iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
+| iPhone 13 mini (`iPhone14,4`) | 27.2 | `24B119` |
 
 Bringing up a target means deriving its kernel addresses, scratch and copyout
 layout, ANE subtype and plane geometry, then adapting native HWX carriers and
